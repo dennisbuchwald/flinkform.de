@@ -8,7 +8,7 @@ import { LEGAL, SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Datenschutzerklärung",
   description:
-    "Was flinkform.de mit deinen Daten macht: kein Tracking, keine Werbe-Cookies, keine externen Skripte. Nur Server-Logs beim Hoster und ein funktionaler Cookie für die Sprachwahl.",
+    "Was flinkform.de mit deinen Daten macht: keine Cookies für Statistik oder Werbung, keine externen Skripte. Server-Logs beim Hoster, eine cookielose, selbst betriebene Statistik und ein funktionaler Cookie für die Sprachwahl.",
   alternates: { canonical: `${SITE_URL}/datenschutz` },
 };
 
@@ -31,9 +31,10 @@ export default function DatenschutzPage() {
             Datenschutzerklärung
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink-soft">
-            Diese Website lädt nichts von fremden Servern, misst nichts und
-            setzt keine Werbe-Cookies. Es gibt entsprechend wenig zu erklären,
-            und genau das steht hier.
+            Diese Website lädt nichts von fremden Servern, setzt keine Werbe-
+            oder Statistik-Cookies und zählt Besuche nur mit einer selbst
+            betriebenen Statistik ohne Cookies. Es gibt entsprechend wenig zu
+            erklären, und genau das steht hier.
           </p>
         </div>
         <div aria-hidden="true" className="h-2 bg-gradient-brand-h" />
@@ -64,7 +65,11 @@ export default function DatenschutzPage() {
 
           <h2>Was diese Website nicht tut</h2>
           <ul>
-            <li>Kein Analyse- oder Tracking-Werkzeug, keine Statistik-Pixel.</li>
+            <li>
+              Kein Google Analytics, kein Meta-Pixel, keine Statistik-Cookies.
+              Die einzige Statistik ist das unten beschriebene, selbst
+              betriebene Umami.
+            </li>
             <li>
               Keine Werbenetzwerke, kein Remarketing, keine Profilbildung.
             </li>
@@ -98,6 +103,45 @@ export default function DatenschutzPage() {
             deshalb nicht ausgeschlossen. Wie {LEGAL.host} mit diesen Daten
             umgeht, steht in{" "}
             <a href={LEGAL.hostPrivacyUrl}>deren Datenschutzerklärung</a>.
+          </p>
+
+          <h2>Statistik (Umami, ohne Cookies)</h2>
+          <p>
+            Um zu sehen, welche Seiten gelesen werden, wie Besucher uns finden
+            und ob die Kauf-Buttons funktionieren, nutzen wir die
+            Open-Source-Software Umami. Sie läuft auf einem von uns selbst
+            betriebenen Server in Deutschland (Hetzner Online GmbH). Dein
+            Browser spricht dabei nur mit flinkform.de: Das Zählskript und die
+            Messung laufen unter dieser Domain, von dort werden die Angaben an
+            unseren Statistik-Server weitergereicht. Es gibt keinen
+            Drittanbieter, und wir geben die Daten an niemanden weiter.
+          </p>
+          <p>
+            Umami setzt keine Cookies und legt nichts in deinem Browser ab.
+            Erfasst werden die aufgerufene Seite, die verweisende Seite,
+            Browser, Betriebssystem, Geräteart, Bildschirmgröße, Sprache sowie
+            Land, Region und Stadt, die aus der IP-Adresse abgeleitet werden.
+            Die IP-Adresse selbst wird nicht gespeichert. Um Aufrufe eines
+            Besuchs zusammenzufassen, bildet Umami aus IP-Adresse und
+            Browserkennung eine verschlüsselte Kennung, die sich regelmäßig
+            ändert. Daraus lässt sich nicht auf dich schließen, und wir bilden
+            keine Profile.
+          </p>
+          <p>
+            Außerdem zählen wir einzelne Klicks ohne Bezug zu deiner Person,
+            zum Beispiel „Checkout geöffnet“ mit der gewählten Staffel und dem
+            Gutschein, „Demo geöffnet“, „WordPress.org geöffnet“, „Preise
+            gesehen“, „Gutschein kopiert“ oder „Sprache gewechselt“. Was du im
+            Checkout eingibst, erfahren wir dadurch nicht.
+          </p>
+          <p>
+            Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes
+            Interesse ist, die Website und unser Angebot zu verbessern. Da
+            nichts auf deinem Gerät gespeichert wird, ist keine Einwilligung
+            nach § 25 TDDDG nötig. Du kannst widersprechen, indem du „Do Not
+            Track“ in deinem Browser einschaltest, dann wirst du gar nicht
+            erfasst. Die Statistik-Daten löschen wir, sobald wir sie nicht mehr
+            brauchen.
           </p>
 
           <h2>Sprachwahl (funktionaler Cookie)</h2>

@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import PromoBar from "@/components/PromoBar";
 import { isPromoActive, PROMO_BOOT_SCRIPT } from "@/lib/promo";
 import Footer from "@/components/Footer";
+import Analytics from "@/components/Analytics";
 import JsonLd from "@/components/JsonLd";
 import { SITE_URL } from "@/lib/site";
 import { siteGraph } from "@/lib/schema";
@@ -67,6 +68,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer locale="de" />
+        <Analytics />
       </body>
     </html>
   );

@@ -1,6 +1,7 @@
 "use client";
 
 import type { FormEvent } from "react";
+import { track } from "@/lib/analytics";
 import { CONTACT_MAIL } from "@/lib/site";
 import type { Locale } from "@/lib/i18n/routes";
 
@@ -87,6 +88,7 @@ export default function ProInquiryForm({ locale = "de" }: { locale?: Locale }) {
     const website = String(data.get("website") ?? "");
     const usecase = String(data.get("usecase") ?? "");
     const plan = String(data.get("plan") ?? "");
+    track("Pro-Anfrage abgeschickt", { plan });
     const subject = encodeURIComponent(t.subject(name));
     const body = encodeURIComponent(t.body(name, website, usecase, plan));
     window.location.href = `mailto:${CONTACT_MAIL}?subject=${subject}&body=${body}`;

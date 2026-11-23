@@ -31,6 +31,7 @@ export default function CopyMarkup({
         <button
           type="button"
           onClick={copy}
+          data-track="Vorlage kopiert"
           className="rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-ink transition-[color,background-color,border-color,opacity]"
           aria-live="polite"
         >

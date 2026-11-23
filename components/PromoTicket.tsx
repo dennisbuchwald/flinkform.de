@@ -74,6 +74,7 @@ export default function PromoTicket({
           {cta && (
             <Link
               href={cta.href}
+              data-track="Aktions-Ticket geklickt"
               className="mt-5 rounded-full bg-gradient-pro px-5 py-3 text-center text-[0.95rem] font-semibold text-white transition-[color,background-color,border-color,opacity] hover:opacity-95"
             >
               {cta.label} →

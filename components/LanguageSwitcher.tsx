@@ -56,6 +56,8 @@ function Option({
       aria-selected={active}
       disabled={disabled}
       onClick={onClick}
+      data-track={active ? undefined : "Sprache gewechselt"}
+      data-track-zu={label}
       className={`flex w-full items-center justify-between gap-3 rounded-xl px-3 py-2 text-left text-sm transition-colors ${
         active
           ? "bg-brand-violet/8 font-semibold text-brand-violet"
@@ -175,6 +177,8 @@ export function LanguageSwitcherInline({ t }: { t: SwitcherLabels }) {
             aria-selected={active}
             disabled={disabled}
             onClick={() => select(opt.locale, opt.href)}
+            data-track={active ? undefined : "Sprache gewechselt"}
+            data-track-zu={opt.locale}
             className={`flex-1 rounded-full border px-3 py-2 text-sm font-semibold transition-colors ${
               active
                 ? "border-brand-violet bg-brand-violet text-white"

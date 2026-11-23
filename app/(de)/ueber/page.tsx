@@ -19,7 +19,7 @@ const werte = [
   },
   {
     title: "Privacy ist Architektur, kein Feature",
-    desc: "Datenschutz lässt sich nicht nachrüsten. Deshalb ist Flinkform von der ersten Zeile an so gebaut, dass keine Daten den Server verlassen: kein reCAPTCHA, keine IP-Speicherung, kein Tracking. Diese Website lebt das vor, sie lädt nichts von Drittservern.",
+    desc: "Datenschutz lässt sich nicht nachrüsten. Deshalb ist Flinkform von der ersten Zeile an so gebaut, dass keine Daten den Server verlassen: kein reCAPTCHA, keine IP-Speicherung, kein Tracking. Diese Website lebt das vor: Sie lädt nichts von Drittservern und zählt Besuche nur mit einer selbst betriebenen Statistik ohne Cookies.",
   },
   {
     title: "Nativ statt aufgesetzt",

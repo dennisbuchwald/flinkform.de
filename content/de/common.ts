@@ -78,7 +78,7 @@ export const common = {
       },
     ],
     privacyNote:
-      "Diese Website lädt nichts von Drittservern. Nur ein rein funktionaler Cookie für die Sprachwahl, kein Tracking, kein Banner nötig.",
+      "Diese Website lädt nichts von Drittservern. Nur ein rein funktionaler Cookie für die Sprachwahl und eine selbst betriebene Statistik ohne Cookies, kein Banner nötig.",
     madeWith: "Gemacht mit ❤️ und viel ☕ von",
   },
 } as const;

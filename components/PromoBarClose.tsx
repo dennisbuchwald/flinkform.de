@@ -17,6 +17,7 @@ export default function PromoBarClose({ label }: { label: string }) {
       type="button"
       onClick={close}
       aria-label={label}
+      data-track="Aktionsleiste geschlossen"
       className="absolute right-2 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full text-white/70 transition-colors hover:bg-white/10 hover:text-white"
     >
       <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">

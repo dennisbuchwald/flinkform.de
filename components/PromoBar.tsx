@@ -30,6 +30,7 @@ export default function PromoBar({ locale }: { locale: Locale }) {
         <PromoCountdown locale={locale} className="hidden text-white/90 sm:inline" />
         <Link
           href={localizedHref(locale, "/pro#preise")}
+          data-track="Aktionsleiste geklickt"
           className="font-semibold underline decoration-white/50 underline-offset-2 hover:decoration-white"
         >
           {t.link} →

@@ -17,10 +17,10 @@ export const PAGE_UPDATED = {
   "/rechner": { date: "2026-09-29", sources: ["content/de/rechner.ts", "content/en/rechner.ts"] },
   "/vergleich": { date: "2026-09-28", sources: ["content/de/vergleich.ts", "content/en/vergleich.ts"] },
   "/docs": { date: "2026-09-07", sources: ["app/(de)/docs"] },
-  "/ueber": { date: "2026-09-28", sources: ["app/(de)/ueber"] },
+  "/ueber": { date: "2026-11-23", sources: ["app/(de)/ueber"] },
   "/presse": { date: "2026-09-07", sources: ["app/(de)/presse"] },
   "/impressum": { date: "2026-09-30", sources: ["app/(de)/impressum"] },
-  "/datenschutz": { date: "2026-09-30", sources: ["app/(de)/datenschutz"] },
+  "/datenschutz": { date: "2026-11-23", sources: ["app/(de)/datenschutz"] },
 } as const;
 
 export type UpdatedPath = keyof typeof PAGE_UPDATED;

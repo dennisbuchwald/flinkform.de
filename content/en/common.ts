@@ -78,7 +78,7 @@ export const common = {
       },
     ],
     privacyNote:
-      "This site doesn't load anything from third-party servers. Just one purely functional cookie for your language choice, no tracking, no banner needed.",
+      "This site doesn't load anything from third-party servers. Just one purely functional cookie for your language choice and self-hosted, cookieless statistics, no banner needed.",
     madeWith: "Made with ❤️ and a lot of ☕ by",
   },
 } as const;
