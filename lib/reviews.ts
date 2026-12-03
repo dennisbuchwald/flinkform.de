@@ -94,3 +94,19 @@ export const FEATURED_QUOTE: {
   author: string;
   role: string;
 } | null = null;
+
+/**
+ * Unabhängiger Test, wörtlich zitiert (gleiche Regeln wie oben: nicht
+ * umformulieren, nicht übersetzen, die englische Seite zeigt das deutsche
+ * Original mit Hinweis). HostPress hat Flinkform kostenlos zum Testen
+ * bekommen, das steht im Artikel selbst. Logo erst nach Freigabe von HostPress.
+ */
+export const PRESS_TEST = {
+  outlet: "HostPress",
+  href: "https://www.hostpress.de/blog/flinkform/",
+  date: "2026-12-02",
+  quote:
+    "Vieles wird hier vereint, was bei anderen Plugins fehlt, teuer ist oder als zusätzliches Plugin integriert werden kann.",
+  quotePricing:
+    "Mit bis zu 25 Kundenseiten liegst du bei unter 6 € pro Webseite und pro Jahr. Ein gutes Preis-Leistungs-Verhältnis, wie wir finden.",
+} as const;

@@ -215,6 +215,11 @@ export const home: HomeDict = {
     clientSites: "Running on {count} client sites built by dbw media.",
     notice:
       "Anyone with a WordPress.org account can leave a review there. WordPress.org doesn't verify whether someone actually uses the plugin, and neither do we.",
+    press: {
+      label: "Tested by HostPress",
+      source: "HostPress blog, December 2, 2026 (in German, quoted as written)",
+      link: "Read the review (German) →",
+    },
   },
   proTeaser: {
     eyebrow: "Flinkform Pro",
@@ -336,7 +341,7 @@ export const home: HomeDict = {
       },
       {
         q: "Is Flinkform a good fit for agencies?",
-        a: "That's what the Agency license is for: €149 a year for up to 25 sites, under €6 per client site. The free plugin loads no external service, picks up the design from theme.json, and keeps pages cacheable. No per-client styling and no third-party section in each privacy policy.",
+        a: "That's what the Agency license is for: €149 a year for up to 25 sites, under €6 per client site. The free plugin loads no external service, adapts to the theme's fonts and colors, and keeps pages cacheable. No per-client styling and no third-party section in each privacy policy.",
       },
       {
         q: "Do I need reCAPTCHA for spam protection?",
@@ -356,7 +361,11 @@ export const home: HomeDict = {
       },
       {
         q: "Does Flinkform work with my theme?",
-        a: "Yes. Flinkform reads your theme's design tokens from theme.json and picks up colors, typography, spacing, and corner radius automatically. Tested with GeneratePress, Twenty Twenty-Five, Astra, and Kadence. And where your theme doesn't quite fit, you can set colors for headings, labels, and help text directly in the editor, no CSS required.",
+        a: "Yes, with any theme that supports the block editor. Flinkform deliberately brings no design of its own: font and text color always come from your theme. If your theme's theme.json defines a main color named \"primary\", Flinkform uses it for buttons and focus rings. Many themes name their colors differently; then the button stays a neutral dark and you set the color once in the form's Style panel. That's also where you pick the field style, corner radius, and colors for labels and help text, no CSS required. We use Flinkform with GeneratePress every day.",
+      },
+      {
+        q: "Does Flinkform work with Elementor or Divi?",
+        a: "No, and that's on purpose. Flinkform is meant to feel like WordPress itself, so every field is a block in the block editor. Elementor and Divi have their own editors; there is no Flinkform widget for them, and none is planned. If your site runs on Elementor, you can only use Flinkform on pages or posts built with the block editor.",
       },
       {
         q: "Does Flinkform work inside a popup or modal?",

@@ -196,6 +196,10 @@ export const pro: ProDict = {
       desc: "If Flinkform Pro isn't right for your project, send a short email and you get the full amount back. Even after you've downloaded it.",
       note: "A voluntary guarantee from us, on top of your statutory rights.",
     },
+    press: {
+      source: "HostPress on the Agency license (German, quoted as written).",
+      link: "Read the review →",
+    },
     footNotes: [
       "✓ Ready to use right after purchase",
       "✓ Cancel any year",

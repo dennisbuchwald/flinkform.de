@@ -11,6 +11,7 @@ import { CF7_IMPORT_SINCE, DEMO_URL, FEATURED_IN, FREE_VERSION, PLAYGROUND_URL, 
 import {
   CLIENT_SITES_COUNT,
   FEATURED_QUOTE,
+  PRESS_TEST,
   REVIEWS,
   REVIEWS_URL,
   REVIEW_SUMMARY,
@@ -540,6 +541,21 @@ export default function HomeContent({ locale, t }: { locale: Locale; t: HomeDict
             </figcaption>
           </figure>
         )}
+        <figure className="card mt-5 p-8">
+          <p className="text-xs font-semibold uppercase tracking-wide text-brand-violet">{t.proof.press.label}</p>
+          <blockquote lang="de" cite={PRESS_TEST.href} className="mt-3 text-lg leading-relaxed text-ink">
+            <p>„{PRESS_TEST.quote}“</p>
+          </blockquote>
+          <figcaption className="mt-4 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-ink-muted">
+            <span>{t.proof.press.source}</span>
+            <a
+              href={PRESS_TEST.href}
+              className="font-semibold text-brand-violet underline decoration-brand-violet/30 underline-offset-4 hover:decoration-brand-violet"
+            >
+              {t.proof.press.link}
+            </a>
+          </figcaption>
+        </figure>
         {CLIENT_SITES_COUNT !== null && (
           <p className="mt-6 text-[1.02rem] font-semibold text-ink">
             {t.proof.clientSites.replace("{count}", String(CLIENT_SITES_COUNT))}

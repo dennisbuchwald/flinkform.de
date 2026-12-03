@@ -224,6 +224,11 @@ export const home = {
     clientSites: "Im Einsatz auf {count} Kundenseiten von dbw media.",
     notice:
       "Bewerten kann auf WordPress.org jeder mit einem WordPress.org-Konto. Ob jemand das Plugin tatsächlich nutzt, prüft WordPress.org nicht, und wir auch nicht.",
+    press: {
+      label: "Im Test bei HostPress",
+      source: "HostPress-Blog, 2. Dezember 2026",
+      link: "Zum Testbericht →",
+    },
   },
   proTeaser: {
     eyebrow: "Flinkform Pro",
@@ -346,7 +351,7 @@ export const home = {
       },
       {
         q: "Lohnt sich Flinkform für Agenturen?",
-        a: "Dafür ist die Agency-Lizenz gemacht: 149 € im Jahr für bis zu 25 Websites, unter 6 € pro Kundenseite. Das kostenlose Plugin bindet keinen externen Dienst ein, übernimmt das Design aus der theme.json und hält die Seiten cachebar. Kein Styling und kein Drittanbieter-Absatz in der Datenschutzerklärung pro Kunde.",
+        a: "Dafür ist die Agency-Lizenz gemacht: 149 € im Jahr für bis zu 25 Websites, unter 6 € pro Kundenseite. Das kostenlose Plugin bindet keinen externen Dienst ein, passt sich an Schrift und Farben des Themes an und hält die Seiten cachebar. Kein Styling und kein Drittanbieter-Absatz in der Datenschutzerklärung pro Kunde.",
       },
       {
         q: "Brauche ich reCAPTCHA für den Spam-Schutz?",
@@ -366,7 +371,11 @@ export const home = {
       },
       {
         q: "Funktioniert Flinkform mit meinem Theme?",
-        a: "Ja. Flinkform liest die Design-Tokens deines Themes aus theme.json und übernimmt Farben, Typografie, Abstände und Eckenradius automatisch. Getestet mit GeneratePress, Twenty Twenty-Five, Astra und Kadence. Und wo das Theme nicht passt, stellst du Farben für Überschriften, Beschriftungen und Hinweistexte direkt im Editor ein, ganz ohne CSS.",
+        a: "Ja, mit jedem Theme, das den Block-Editor unterstützt. Flinkform bringt bewusst kein eigenes Design mit: Schrift und Textfarbe kommen immer aus dem Theme. Hat das Theme in der theme.json eine Hauptfarbe namens „primary“, nutzt Flinkform sie für Buttons und Fokusrahmen. Viele Themes benennen ihre Farben anders, dann bleibt der Button neutral dunkel und du stellst die Farbe einmal im Style-Panel des Formulars ein. Dort legst du auch Feldstil, Rundung und die Farben für Beschriftungen und Hinweistexte fest, ganz ohne CSS. Wir selbst setzen Flinkform täglich mit GeneratePress ein.",
+      },
+      {
+        q: "Funktioniert Flinkform mit Elementor oder Divi?",
+        a: "Nein, und das ist eine bewusste Entscheidung. Flinkform soll sich anfühlen wie WordPress selbst, deshalb ist jedes Feld ein Block im Block-Editor. Elementor und Divi haben einen eigenen Editor, dort gibt es kein Flinkform-Widget, und eins ist auch nicht geplant. Läuft deine Website mit Elementor, kannst du Flinkform nur auf Seiten oder Beiträgen nutzen, die mit dem Block-Editor gebaut sind.",
       },
       {
         q: "Funktioniert Flinkform in einem Popup oder Modal?",

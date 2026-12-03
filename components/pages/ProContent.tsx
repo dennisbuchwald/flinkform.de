@@ -10,6 +10,7 @@ import PromoScroll from "@/components/PromoScroll";
 import { PROMO, fillPromoPrice, formatPrice, promoPrice } from "@/lib/promo";
 import { Section, SectionHeading, Eyebrow } from "@/components/Section";
 import { LIFETIME, PRICING } from "@/lib/site";
+import { PRESS_TEST } from "@/lib/reviews";
 import {
   LIFETIME_CHECKOUT_URL,
   PRO_SALES_ENABLED,
@@ -291,6 +292,20 @@ export default function ProContent({ locale, t }: { locale: Locale; t: ProDict }
             <p className="mt-2 text-xs text-ink-muted">{t.pricing.guarantee.note}</p>
           </div>
         </div>
+        <figure className="mx-auto mt-6 max-w-3xl text-center">
+          <blockquote lang="de" cite={PRESS_TEST.href} className="text-[1.05rem] leading-relaxed text-ink">
+            <p>„{PRESS_TEST.quotePricing}“</p>
+          </blockquote>
+          <figcaption className="mt-2 text-sm text-ink-muted">
+            {t.pricing.press.source}{" "}
+            <a
+              href={PRESS_TEST.href}
+              className="font-semibold text-brand-violet underline decoration-brand-violet/30 underline-offset-4 hover:decoration-brand-violet"
+            >
+              {t.pricing.press.link}
+            </a>
+          </figcaption>
+        </figure>
         <ul className="mt-6 flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm font-medium text-ink-soft">
           {t.pricing.footNotes.map((note) => (
             <li key={note}>{note}</li>

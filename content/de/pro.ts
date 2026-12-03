@@ -185,6 +185,10 @@ export const pro = {
       desc: "Passt Flinkform Pro nicht zu deinem Projekt, schreib eine kurze Mail und du bekommst den vollen Betrag zurück. Auch nach dem Download.",
       note: "Eine freiwillige Garantie von uns, zusätzlich zu deinen gesetzlichen Rechten.",
     },
+    press: {
+      source: "HostPress im Test zur Agency-Lizenz.",
+      link: "Zum Testbericht →",
+    },
     footNotes: [
       "✓ Sofort nutzbar nach dem Kauf",
       "✓ Jährlich kündbar",
