@@ -12,6 +12,15 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "formular-plugin-mit-ki-selbst-bauen",
+    title: "Formular-Plugin mit KI selbst bauen? Was beim Vibe Coding schiefgeht",
+    description:
+      "ChatGPT oder Claude schreiben dir in zehn Minuten ein WordPress-Kontaktformular. Warum das Formular danach trotzdem kaputtgehen kann, welche Fehler wir selbst gemacht haben und wann der Eigenbau mit KI wirklich passt.",
+    date: "2026-12-07",
+    tag: "WordPress",
+    readingMinutes: 7,
+  },
+  {
     slug: "wordpress-formular-daten-usa",
     title:
       "Dein Kontaktformular funkt in die USA: Der komplette DSGVO-Guide für WordPress-Formulare",

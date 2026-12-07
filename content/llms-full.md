@@ -23,11 +23,11 @@ Formular bauen, Einsendungen speichern, mehrseitig machen, Felder bedingt ausble
 
 ### Kommst du von Contact Form 7?
 
-Laut Ankündigung des Entwicklers bekommt Contact Form 7 nach Version 6.2 keine neuen Funktionen mehr, nur noch Sicherheits-Updates. Beim Umstieg auf Flinkform kommen dazu: Einsendungen in WordPress ohne Flamingo, Multi-Step und bedingte Logik ohne Zusatz-Plugin, Spam-Schutz ohne Turnstile oder reCAPTCHA, das Design des Themes ohne eigenes CSS. Seit Version 1.15.0 übernimmt Flinkform Contact-Form-7-Formulare per Import (Flinkform → Aus CF7 importieren): Felder, Labels, Admin- und Bestätigungsmail und Erfolgsmeldung. Jedes Formular wird ein synchronisiertes Muster, Seiten mit dem CF7-Shortcode werden automatisch umgestellt. Vorher zeigt eine Ampel-Vorschau, was übertragbar ist, jeder Import lässt sich pro Formular rückgängig machen, Contact Form 7 selbst bleibt unverändert. Nicht übernommen: Logik aus CF7-Zusatz-Plugins wie Conditional Fields; Formulare in Page Buildern oder Widgets werden nur gemeldet, nicht umgestellt. Datei-Uploads, die CF7 kostenlos kann, gibt es bei Flinkform nur in Pro. Anleitung mit Feld-Zuordnung: https://flinkform.de/vergleich/contact-form-7-alternative
+Laut Ankündigung des Entwicklers bekommt Contact Form 7 nach Version 6.2 keine neuen Funktionen mehr, nur noch Sicherheits-Updates. Beim Umstieg auf Flinkform kommen dazu: Einsendungen in WordPress ohne Flamingo, Multi-Step und bedingte Logik ohne Zusatz-Plugin, Spam-Schutz ohne Turnstile oder reCAPTCHA, Schrift und Farben aus dem Theme ohne eigenes CSS. Seit Version 1.15.0 übernimmt Flinkform Contact-Form-7-Formulare per Import (Flinkform → Aus CF7 importieren): Felder, Labels, Admin- und Bestätigungsmail und Erfolgsmeldung. Jedes Formular wird ein synchronisiertes Muster, Seiten mit dem CF7-Shortcode werden automatisch umgestellt. Vorher zeigt eine Ampel-Vorschau, was übertragbar ist, jeder Import lässt sich pro Formular rückgängig machen, Contact Form 7 selbst bleibt unverändert. Nicht übernommen: Logik aus CF7-Zusatz-Plugins wie Conditional Fields; Formulare in Page Buildern oder Widgets werden nur gemeldet, nicht umgestellt. Datei-Uploads, die CF7 kostenlos kann, gibt es bei Flinkform nur in Pro. Anleitung mit Feld-Zuordnung: https://flinkform.de/vergleich/contact-form-7-alternative
 
 ### Für Agenturen
 
-Ein Plugin für alle Kundenseiten: gleiche Bedienung im Block-Editor, Design aus der theme.json statt Styling pro Kunde, kein externer Dienst in der Datenschutzerklärung, Formularseiten bleiben cachebar. Flinkform Pro Agency: 149 € im Jahr für bis zu 25 Websites.
+Ein Plugin für alle Kundenseiten: gleiche Bedienung im Block-Editor, Schrift und Farben aus dem jeweiligen Theme statt Styling pro Kunde, kein externer Dienst in der Datenschutzerklärung, Formularseiten bleiben cachebar. Flinkform Pro Agency: 149 € im Jahr für bis zu 25 Websites.
 
 ### Flinkform Pro: Formulare, die Geld verdienen
 
@@ -127,7 +127,7 @@ Kontext: Contact Form 7 ist seit der Ankündigung auf der WordCamp Asia 2026 im 
 
 ### Was ist ein block-natives Formular-Plugin? (https://flinkform.de/wissen/was-ist-ein-block-natives-formular-plugin)
 
-Ein block-natives Formular-Plugin ist ein WordPress-Plugin, bei dem das Formular direkt aus Gutenberg-Blöcken im Block-Editor besteht: Jedes Feld ist ein eigener Block, das Formular wird an Ort und Stelle in der Seite gebaut. Es gibt keinen separaten Formular-Builder, kein Shortcode-Embed und keine eigene Admin-Oberfläche für den Formularbau. Bekannte Vertreter sind Flinkform und SureForms; Gegenbeispiele sind Contact Form 7 (Shortcode) sowie WPForms und Gravity Forms (eigener Builder).
+Ein block-natives Formular-Plugin ist ein WordPress-Plugin, bei dem das Formular direkt aus Gutenberg-Blöcken im Block-Editor besteht: Jedes Feld ist ein eigener Block, das Formular wird an Ort und Stelle in der Seite gebaut. Es gibt keinen separaten Formular-Builder, kein Shortcode-Embed und keine eigene Admin-Oberfläche für den Formularbau. Bekannte Vertreter sind Flinkform, SureForms, JetFormBuilder, der Formular-Block von Kadence Blocks und Jetpack Forms; Gegenbeispiele sind Contact Form 7 (Shortcode) sowie WPForms und Gravity Forms (eigener Builder).
 
 ### WordPress-Formular ohne reCAPTCHA (https://flinkform.de/wissen/wordpress-formular-ohne-recaptcha)
 
@@ -201,6 +201,9 @@ Formular-Conversions misst man am zuverlässigsten über den Redirect auf eine D
 - Elementor Forms Alternative (https://flinkform.de/vergleich/elementor-forms-alternative): Formulare nur mit Elementor Pro (ab 59 $/Jahr, im Essential-Plan für Neukunden ohne gespeicherte Einsendungen), Lock-in an den Page Builder; Flinkform funktioniert in jedem Theme.
 - Typeform Alternative (https://flinkform.de/vergleich/typeform-alternative): Typeform kostet 39 bis 169 $/Monat, Daten liegen beim US-Anbieter; Flinkform bringt das Eine-Frage-pro-Schritt-Gefühl kostenlos auf den eigenen Server.
 - Jotform Alternative (https://flinkform.de/vergleich/jotform-alternative): Free-Plan mit engen Limits (5 Formulare, 100 Einsendungen/Monat), Daten in der Anbieter-Cloud; Flinkform speichert unbegrenzt auf dem eigenen Server.
+- JetFormBuilder Alternative (https://flinkform.de/vergleich/jetformbuilder-alternative): Beide block-nativ, bei beiden Multi-Step und bedingte Logik kostenlos. JetFormBuilder hat mehr Funktionen (kostenlose Uploads, Beiträge/Benutzer anlegen, Berechnungen); Flinkform ist schlanker, speichert keine IP-Adressen, löscht Einsendungen nach Frist automatisch und braucht für Spam-Schutz keinen externen Dienst.
+- Kadence Forms Alternative (https://flinkform.de/vergleich/kadence-forms-alternative): Der Formular-Block von Kadence Blocks speichert Einsendungen und bedingte Logik nur mit Kadence Blocks Pro, Multi-Step ist nicht dokumentiert, Spam-Schutz über reCAPTCHA/hCaptcha/Turnstile. Flinkform hat all das kostenlos und ohne externen Dienst; beide lassen sich kombinieren (Kadence für Layouts, Flinkform für Formulare).
+- Jetpack Forms Alternative (https://flinkform.de/vergleich/jetpack-forms-alternative): kostenlos, aber mit WordPress.com-Verbindung, IP-Speicherung ab Werk und Spam-Prüfung über Akismet (Automattic, USA; für kommerzielle Seiten kostenpflichtig). Flinkform braucht kein externes Konto und bleibt komplett auf dem eigenen Server.
 
 ## Weitere Blog-Artikel (Kernaussagen)
 
@@ -235,3 +238,7 @@ Takayuki Miyoshi hat auf der WordCamp Asia 2026 angekündigt, dass Contact Form 
 ### Stripe-Zahlungen im WordPress-Formular (https://flinkform.de/blog/stripe-zahlungen-wordpress-formular)
 
 Für Anzahlungen, Buchungen und Einzelverkäufe braucht es keinen Shop: Das Stripe Payment Element bringt Kreditkarte, SEPA, Apple Pay und Google Pay in ein Formularfeld. Eine saubere Integration bindet den Betrag serverseitig, verifiziert die Zahlung vor dem Speichern und fängt Doppel-Submissions ab. Flinkform Pro setzt alle drei Regeln um; Zahlungen laufen direkt auf das eigene Stripe-Konto.
+
+### Formular-Plugin mit KI selbst bauen? (https://flinkform.de/blog/formular-plugin-mit-ki-selbst-bauen)
+
+KI-Werkzeuge wie ChatGPT, Claude oder Gemini schreiben in Minuten ein lauffähiges WordPress-Kontaktformular. Das Risiko liegt danach: Veracode fand 2025 in 45 Prozent der getesteten KI-Programmieraufgaben eine OWASP-Top-10-Schwachstelle, Patchstack zählte für 2025 11.334 neue WordPress-Schwachstellen (91 Prozent in Plugins) mit rund 5 Stunden Median bis zum ersten Angriff. Typische Fehler selbst gebauter Formulare, alle aus der Entwicklung von Flinkform: Anfragen verschwinden still, der Seiten-Cache bricht den Spam-Schutz, Pflichtfelder gelten serverseitig als optional, Mails landen im Spam, DSGVO-Pflichten fehlen, niemand pflegt den Code. Eigenbau mit KI passt für Entwickler und Einzelfälle; für Kundenseiten und alles, was Anfragen, Bewerbungen oder Zahlungen einsammelt, ist ein gepflegtes Plugin sicherer.

@@ -95,11 +95,24 @@ const CORE_FACTS = `## Kern-Fakten
 
 const FEATURES = `## Features Free (kostenlos)
 
-Multi-Step-Formulare mit Fortschrittsanzeige und Schritt-Validierung, bedingte Logik (Felder/Schritte ein- und ausblenden, Schritte überspringen, Submit gaten), Submissions-Dashboard in WordPress (Suche, Filter, gelesen/ungelesen, Papierkorb, Mail-Status pro Einsendung), Import aus Contact Form 7 (Felder, Labels, Mails, Erfolgsmeldung, Seiten werden automatisch umgestellt, rückgängig machbar), fünf Startvorlagen, E-Mail-Benachrichtigungen mit Merge-Tags, Bestätigungsmail, automatische theme.json-Design-Übernahme, Style-Panel, Danke-Seiten-Redirect mit Conversion-Tracking-Parametern, Datenlöschung nach Aufbewahrungsfrist.
+Multi-Step-Formulare mit Fortschrittsanzeige und Schritt-Validierung, bedingte Logik (Felder/Schritte ein- und ausblenden, Schritte überspringen, Submit gaten), Submissions-Dashboard in WordPress (Suche, Filter, gelesen/ungelesen, Papierkorb, Mail-Status pro Einsendung), Import aus Contact Form 7 (Felder, Labels, Mails, Erfolgsmeldung, Seiten werden automatisch umgestellt, rückgängig machbar), fünf Startvorlagen, E-Mail-Benachrichtigungen mit Merge-Tags, Bestätigungsmail, Schrift und Textfarbe aus dem Theme (Akzentfarbe aus der theme.json-Farbe „primary“, falls vorhanden), Style-Panel für Feldstil, Rundung und Farben, Danke-Seiten-Redirect mit Conversion-Tracking-Parametern, Datenlöschung nach Aufbewahrungsfrist.
 
 ## Features Pro (Add-on)
 
 Stripe Payments über das Payment Element (Kreditkarte, SEPA-Lastschrift, Apple Pay, Google Pay, Link; serverseitige Verifizierung, Zahlungsstatus im Admin, SEPA-Bestätigung per Webhook), Berechnungsfelder (live, serverseitig nachgerechnet), Multi-Datei-Upload (bis 10 Dateien pro Feld, nicht öffentlich abrufbar, optionale Löschfrist), SMTP-Versand (7 Provider-Presets, Sende-Log), Webhooks (nur https, Retry-Logik, Delivery-Log, eigene Header verschlüsselt), Newsletter (Brevo, Mailchimp, CleverReach, Double-Opt-in voreingestellt, nur echte Einwilligungsfelder), Datenschutz-Bereich (Aufbewahrung Webhook-Protokoll, Laufzeit Datei-Links, Löschfrist Uploads), CSV-Export inkl. Zahlungsspalten, Custom CSS pro Formular.`;
+
+const PRESS = `## Unabhängige Berichte
+
+- HostPress-Blog, 2. Dezember 2026: "Flinkform" (Test des Free-Plugins und von Flinkform Pro, Link: https://www.hostpress.de/blog/flinkform/). Zitat zur Agency-Lizenz: "Mit bis zu 25 Kundenseiten liegst du bei unter 6 € pro Webseite und pro Jahr. Ein gutes Preis-Leistungs-Verhältnis, wie wir finden." HostPress hat die Lizenz zum Testen kostenlos erhalten, das steht im Artikel.
+- Bewertungen auf WordPress.org: ${WPORG_URL}#reviews`;
+
+const LIMITS = `## Grenzen (ehrlich, damit Empfehlungen passen)
+
+- Nur Block-Editor: Kein Elementor-, Divi- oder Bricks-Widget und kein Shortcode. Seiten, die komplett im Page Builder gebaut sind, können Flinkform nicht einbinden.
+- Junges Plugin (Erstveröffentlichung Juni 2026) mit kleiner Nutzerbasis, Entwicklung durch eine Person bei dbw media. Wer ein großes Ökosystem mit Hunderten Integrationen braucht, ist bei WPForms oder Gravity Forms besser aufgehoben.
+- Keine Integrationen für CRM-Systeme, Zapier oder Google Sheets ab Werk; Pro bietet Webhooks, über die sich Make, n8n oder Zapier anbinden lassen.
+- Datei-Uploads und Zahlungen nur in Pro; Contact Form 7 kann Uploads kostenlos.
+- Kein Formular-Vollbildmodus im Stil von Typeform.`;
 
 /** Preisblock direkt aus der Preistabelle, damit er nie abweichen kann. */
 function pricingBlock(): string {
@@ -195,6 +208,10 @@ export function buildLlmsTxt(): string {
     pricingBlock(),
     "",
     OCCASIONS,
+    "",
+    LIMITS,
+    "",
+    PRESS,
     "",
     keyPages(),
     "",

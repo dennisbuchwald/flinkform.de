@@ -1,0 +1,109 @@
+import BlogArticle from "@/components/BlogArticle";
+import { SITE_URL } from "@/lib/site";
+
+export const metadata = {
+  title: "Formular-Plugin mit KI selbst bauen? Was beim Vibe Coding schiefgeht",
+  description:
+    "ChatGPT oder Claude schreiben dir in zehn Minuten ein WordPress-Kontaktformular. Warum das Formular danach trotzdem kaputtgehen kann, welche Fehler wir selbst gemacht haben und wann der Eigenbau mit KI wirklich passt.",
+  alternates: { canonical: `${SITE_URL}/blog/formular-plugin-mit-ki-selbst-bauen` },
+};
+
+export default function Layout({ children }) {
+  return <BlogArticle slug="formular-plugin-mit-ki-selbst-bauen">{children}</BlogArticle>;
+}
+
+Ja, eine KI wie ChatGPT, Claude oder Gemini schreibt dir in wenigen Minuten ein funktionierendes WordPress-Kontaktformular, als Plugin oder als Code-Schnipsel fürs Theme. Das Problem ist nicht der erste Tag, sondern alles danach: Ein Formular, das im Test einmal klappt, kann trotzdem Spam durchlassen, Anfragen still verlieren, mit dem Seiten-Cache brechen oder eine Sicherheitslücke öffnen. Für ein einzelnes Formular auf der eigenen Seite, das du selbst verstehst und pflegst, ist der KI-Eigenbau vertretbar. Für Kundenseiten und für alles, was Anfragen, Bewerbungen oder Geld einsammelt, ist ein gepflegtes Plugin die sicherere Wahl.
+
+## Warum gerade alle ihr Formular selbst bauen wollen
+
+Formulare sind der naheliegendste Kandidat für Vibe Coding: kleine Aufgabe, klares Ergebnis, und die großen Plugins wirken mit ihren Abo-Preisen und Upsell-Bannern überladen. Ein Prompt wie "Schreib mir ein WordPress-Plugin mit einem Kontaktformular, das eine Mail schickt" liefert sofort Code, der läuft. Das ist echter Fortschritt, und wir wollen ihn nicht kleinreden: Auch wir nutzen KI beim Entwickeln, als Werkzeug.
+
+Der Haken steckt in einem Satz, den die Agentur WebDevStudios nach der Prüfung eines komplett mit KI erzeugten Plugins geschrieben hat: "functional doesn't mean secure". In diesem einen Plugin fanden sie mehr als 100 Sicherheitsprobleme, darunter mehrere kritische ([WebDevStudios, Februar 2026](https://webdevstudios.com/2026/02/02/vibe-coding-risks-why-ai-acceleration-needs-engineering-discipline/)).
+
+## Was die Zahlen sagen
+
+- **KI-Code und Sicherheit:** Veracode hat mehr als 100 Sprachmodelle an 80 Programmieraufgaben getestet. In 45 Prozent der Fälle baute der erzeugte Code eine Schwachstelle aus den OWASP Top 10 ein. Gegen Cross-Site-Scripting, die typische Lücke in Formularen, sicherte er in 86 Prozent der Fälle nicht ab ([Veracode, Juli 2025](https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/)).
+- **WordPress-Plugins allgemein:** Patchstack zählte für 2025 insgesamt 11.334 neue Schwachstellen im WordPress-Ökosystem, 42 Prozent mehr als im Vorjahr, 91 Prozent davon in Plugins. Stark ausgenutzte Lücken wurden im gewichteten Median nach rund 5 Stunden das erste Mal angegriffen. Vibe Coding nennt der Bericht ausdrücklich als Entwicklung, die mit WordPress verschmilzt ([Patchstack, State of WordPress Security in 2026](https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/)).
+
+Fünf Stunden sind der entscheidende Wert. Ein gepflegtes Plugin bekommt nach einer gemeldeten Lücke ein Update, das über WordPress automatisch auf alle Seiten verteilt wird. Ein selbst generiertes Plugin hat niemanden, der eine Lücke meldet, und niemanden, der sie schließt.
+
+## Wo selbst gebaute Formulare kaputtgehen
+
+Die folgenden Punkte stammen nicht aus Lehrbüchern, sondern aus der Entwicklung von Flinkform. Jeden davon haben wir selbst erlebt und behoben. Keiner davon fällt auf, wenn man das Formular einmal ausfüllt und die Mail ankommt.
+
+### 1. Anfragen verschwinden still
+
+Ein Formular kann eine Einsendung aus Sicherheitsgründen verwerfen, etwa weil sie wie Spam aussieht. Wenn diese Prüfung zu streng oder fehlerhaft ist, landet ein echter Besucher auf einer neutralen Seite, und niemand merkt, dass seine Anfrage nie angekommen ist. Bei uns war es ein Formular im Footer-Bereich einer Seite: Der Code suchte das Formular nur im Seiteninhalt, fand es nicht und verwarf jede Einsendung. Im Test auf der Kontaktseite lief alles.
+
+### 2. Der Seiten-Cache bricht den Spam-Schutz
+
+Fast jede WordPress-Seite nutzt einen Seiten-Cache. Ein Formular, das einen Sicherheitstoken oder einen Zeitstempel direkt ins HTML schreibt, bekommt aus dem Cache einen Token, der Stunden oder Tage alt ist. Das Ergebnis: Morgens funktioniert das Formular, abends weist es echte Besucher ab. Wir haben dafür den Spam-Schutz in Version 1.14 komplett umgebaut, damit Formularseiten cachebar bleiben.
+
+### 3. Ein Pflichtfeld ist auf dem Server keins
+
+Der Block-Editor speichert Einstellungen nur, wenn sie vom Standard abweichen. Liest der Server-Code die Einstellungen naiv aus, fehlt der Standardwert, und ein Pflichtfeld wie die Datenschutz-Einwilligung gilt serverseitig als freiwillig. Im Browser sieht alles richtig aus, weil dort die Prüfung greift. Bots schicken aber nicht über den Browser.
+
+### 4. Eine Kleinigkeit im JavaScript schaltet alles ab
+
+Ein Eingabefeld mit dem Namen `action` überschreibt im Browser die gleichnamige Eigenschaft des Formulars. Der Code, der die Einsendung ohne Neuladen abschicken sollte, lief dadurch nie, und das Formular fiel unbemerkt auf den alten Weg zurück. Solche Fehler findet man nicht beim Lesen des Codes, sondern nur mit Tests in echten Browsern.
+
+### 5. Mails kommen nicht an
+
+`wp_mail()` ist schnell aufgerufen. Ob die Mail im Postfach oder im Spam landet, hängt aber an SPF, DKIM und DMARC der Domain und an der Absenderadresse. Ein KI-Schnipsel setzt oft die Adresse des Besuchers als Absender. Weil diese Adresse nicht zu deiner Domain passt, landen solche Mails seit den strengeren Regeln von Gmail und Yahoo (Februar 2024) häufig im Spam oder werden abgewiesen. Hintergründe stehen im Artikel [Warum WordPress-Mails im Spam landen](/blog/wordpress-mail-zustellbarkeit).
+
+### 6. Die DSGVO-Pflichten fehlen ganz
+
+Ein generiertes Formular speichert Einsendungen meist gar nicht oder für immer, inklusive IP-Adresse. Aufbewahrungsfristen mit automatischer Löschung, Auskunft und Löschung über die WordPress-Datenschutz-Werkzeuge und ein Einwilligungsfeld, das wirklich geprüft wird, fehlen fast immer, weil niemand danach gefragt hat. Was ein Formular dafür braucht, steht unter [DSGVO-konformes Formular-Plugin](/wissen/dsgvo-konformes-formular-plugin).
+
+### 7. Niemand pflegt den Code
+
+WordPress erscheint mehrmals im Jahr in neuen Versionen, PHP ebenso. Ein Plugin, das heute läuft, kann nach einem Update Warnungen werfen oder ausfallen. Bei einem gepflegten Plugin testet der Hersteller jede neue WordPress-Version. Beim eigenen KI-Plugin bist das du, und zwar auf jeder Seite, auf der es läuft.
+
+## Was ein gepflegtes Plugin anders macht
+
+Der Unterschied ist nicht, ob am Code eine KI mitgeschrieben hat. Der Unterschied ist, was danach passiert: automatisierte Tests, Prüfungen in echten Browsern, Härtetests mit absichtlich kaputten Eingaben, Barrierefreiheits-Prüfungen und Updates, wenn etwas gemeldet wird. Bei Flinkform prüfen wir Releases zusätzlich mit dem offiziellen Plugin-Check-Werkzeug von WordPress.org, und vor der Aufnahme ins Verzeichnis hat das WordPress-Plugin-Team den Code geprüft.
+
+| | KI-Eigenbau | Gepflegtes Plugin (z. B. Flinkform) |
+| --- | --- | --- |
+| Zeit bis zum ersten Formular | ca. 10 Minuten | ca. 5 Minuten im Block-Editor |
+| Kosten | 0 € | 0 € (Free-Version) |
+| Serverseitige Prüfung aller Felder | wenn du daran denkst | eingebaut |
+| Spam-Schutz, der mit Seiten-Cache läuft | selten | eingebaut, ohne reCAPTCHA |
+| Einsendungen gespeichert, mit Löschfrist | selten | eingebaut |
+| Barrierefreiheit (WCAG 2.1 AA) | ungeprüft | per axe-core geprüft, kein formales Audit |
+| Sicherheitslücke gemeldet | niemand erfährt davon | Update für alle Seiten |
+| Neue WordPress-Version | du testest | der Hersteller testet |
+
+## Wann der Eigenbau mit KI völlig in Ordnung ist
+
+- Du bist Entwickler, verstehst jede Zeile des erzeugten Codes und lässt ihn von einem zweiten Blick prüfen.
+- Das Formular ist ein Spezialfall, den kein Plugin abbildet, etwa eine direkte Anbindung an eine interne Anwendung.
+- Es läuft auf genau einer Seite, die du selbst betreust, und es geht nicht um Bewerbungen, Gesundheitsdaten oder Zahlungen.
+
+Dann ist ein schlanker, selbst geschriebener Handler eine saubere Lösung. Die Liste der Pflichtaufgaben steht im Artikel [Geht ein WordPress-Formular ohne Plugin?](/wissen/wordpress-formular-ohne-plugin). Nimm sie als Checkliste für deinen Prompt und für die Prüfung danach.
+
+## Für Agenturen: Die Rechnung kippt bei der zweiten Kundenseite
+
+Ein selbst gebautes Formular auf zehn Kundenseiten heißt zehnmal dieselbe Lücke, wenn eine auftaucht, und zehnmal Handarbeit beim Schließen. Dazu kommt die Haftung: Wer für Kunden baut, verantwortet auch deren Formulare. Ein gepflegtes Plugin verlagert Tests und Updates zum Hersteller. Flinkform ist kostenlos auf [WordPress.org](https://wordpress.org/plugins/flinkform/), für Zahlungen, Datei-Uploads, Webhooks und SMTP gibt es [Flinkform Pro](/pro), die Agency-Lizenz für bis zu 25 Seiten kostet 149 € im Jahr.
+
+## Häufige Fragen
+
+### Kann ChatGPT ein WordPress-Plugin erstellen?
+
+Ja. ChatGPT, Claude und Gemini erzeugen lauffähige WordPress-Plugins, auch mit Formular, Admin-Seite und Mail-Versand. Ob der Code sicher ist, prüft die KI dabei nicht zuverlässig. Laut Veracode enthielt KI-Code in 45 Prozent der getesteten Aufgaben eine Schwachstelle aus den OWASP Top 10.
+
+### Ist ein mit KI erstelltes Kontaktformular DSGVO-konform?
+
+Nicht automatisch. Die üblichen Lücken sind gespeicherte IP-Adressen, fehlende Löschfristen, ein Einwilligungsfeld, das nur im Browser geprüft wird, und eingebundene Dienste wie reCAPTCHA. Ob das Ergebnis passt, musst du selbst prüfen und dokumentieren.
+
+### Was ist sicherer: KI-Code oder ein Plugin von WordPress.org?
+
+Ein aktiv gepflegtes Plugin mit vielen Updates ist in der Regel sicherer, weil gemeldete Lücken geschlossen und automatisch verteilt werden. Plugins im offiziellen Verzeichnis werden vor der Aufnahme geprüft. Ein Plugin, das seit Jahren kein Update hatte, ist dagegen kein Vorteil gegenüber gut geprüftem Eigenbau.
+
+### Kann ich ein KI-Formular später durch ein Plugin ersetzen?
+
+Ja. Bei Flinkform baust du das Formular im Block-Editor neu, das dauert für ein Kontaktformular wenige Minuten. Wer von Contact Form 7 kommt, nutzt den eingebauten Import.
+
+---
+
+**Quellen:** [Veracode: AI-Generated Code Poses Major Security Risks in Nearly Half of All Development Tasks (30.07.2025)](https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/) · [Patchstack: State of WordPress Security in 2026](https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/) · [WebDevStudios: Vibe Coding Risks (02.02.2026)](https://webdevstudios.com/2026/02/02/vibe-coding-risks-why-ai-acceleration-needs-engineering-discipline/)
