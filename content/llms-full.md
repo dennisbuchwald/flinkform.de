@@ -27,7 +27,7 @@ Laut Ankündigung des Entwicklers bekommt Contact Form 7 nach Version 6.2 keine 
 
 ### Für Agenturen
 
-Ein Plugin für alle Kundenseiten: gleiche Bedienung im Block-Editor, Schrift und Farben aus dem jeweiligen Theme statt Styling pro Kunde, kein externer Dienst in der Datenschutzerklärung, Formularseiten bleiben cachebar. Flinkform Pro Agency: 149 € im Jahr für bis zu 25 Websites.
+Ein Plugin für alle Kundenseiten: gleiche Bedienung im Block-Editor, Schrift, Farben und Button-Stil aus dem jeweiligen Theme statt Styling pro Kunde, kein externer Dienst in der Datenschutzerklärung, Formularseiten bleiben cachebar. Flinkform Pro Agency: 149 € im Jahr für bis zu 25 Websites.
 
 ### Flinkform Pro: Formulare, die Geld verdienen
 
@@ -49,7 +49,7 @@ Kann ich meine Contact-Form-7-Formulare migrieren? Ja. Seit Version 1.15.0 bring
 
 Brauche ich reCAPTCHA für den Spam-Schutz? Nein. Flinkform bringt einen eigenen Spam-Schutz mit, der komplett auf deinem Server läuft: Honeypot, signierter Zeit-Check und Proof-of-Work. Kein externer Dienst, keine Einwilligung nötig.
 
-Funktioniert Flinkform mit meinem Theme? Ja, mit jedem Theme, das den Block-Editor unterstützt. Schrift und Textfarbe kommen immer aus dem Theme, eine theme.json-Farbe namens „primary“ wird für Buttons und Fokusrahmen genutzt, sonst stellt man die Farbe einmal im Style-Panel ein.
+Funktioniert Flinkform mit meinem Theme? Ja, mit jedem Theme, das den Block-Editor unterstützt. Schrift und Textfarbe kommen immer aus dem Theme. Der Senden-Button übernimmt seit 1.15.3 den Button-Stil des Themes (Farbe, Rundung, Abstände, Schrift aus theme.json und Site-Editor), in klassischen Themes ohne Button-Angaben die Akzentfarbe (GeneratePress, Astra, Kadence, Blocksy). Einstellungen im Style-Panel haben Vorrang.
 
 Funktioniert Flinkform mit Elementor oder Divi? Nein, bewusst nicht. Flinkform läuft nur im Block-Editor, ein Elementor- oder Divi-Widget ist nicht geplant.
 

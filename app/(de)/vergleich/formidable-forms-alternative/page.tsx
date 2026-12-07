@@ -251,8 +251,8 @@ export default function Page() {
               <p>
                 Flinkform ist block-nativ: Jedes Feld ist ein
                 Gutenberg-Block, das Formular entsteht direkt in der Seite,
-                mit Live-Vorschau in deinem Theme-Design. Schrift und
-                Textfarbe kommen aus dem Theme, den Rest regelt das
+                mit Live-Vorschau in deinem Theme-Design. Schrift, Farben
+                und Button-Stil kommen aus dem Theme, Feinheiten regelt das
                 Style-Panel. Kein
                 Kontextwechsel, keine zweite UI. Im Frontend lädt Flinkform
                 unter 15 KB JavaScript, ohne jQuery, und nur auf Seiten mit

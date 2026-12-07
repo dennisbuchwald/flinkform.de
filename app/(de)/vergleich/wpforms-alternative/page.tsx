@@ -174,8 +174,8 @@ export default function Page() {
               </p>
               <p>
                 Dazu bringt Flinkform bewusst kein eigenes Design mit:
-                Schrift und Textfarbe kommen aus deinem Theme, Akzentfarbe
-                und Rundung stellst du im Style-Panel ein. WPForms
+                Schrift, Farben und der Button-Stil kommen aus deinem Theme,
+                Feinheiten stellst du im Style-Panel ein. WPForms
                 bringt eigene Styles mit, die selten auf Anhieb zum Rest der
                 Seite passen.
               </p>

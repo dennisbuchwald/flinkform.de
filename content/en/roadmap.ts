@@ -110,6 +110,17 @@ export const roadmap: RoadmapDict = {
   changelog: [
     {
       area: "Free",
+      version: "1.15.3",
+      date: "Dec 7, 2026",
+      items: [
+        "The submit button takes your theme's button style: color, corner radius, padding and font from theme.json and the Site Editor",
+        "Classic themes like GeneratePress, Astra, Kadence and Blocksy give the button their accent color",
+        "Light theme buttons (e.g. Twenty Twenty-Three) get readable text instead of white on light green",
+        "Tested up to WordPress 7.2",
+      ],
+    },
+    {
+      area: "Free",
       version: "1.15.2",
       date: "Nov 19, 2026",
       items: [

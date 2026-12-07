@@ -36,7 +36,7 @@ export const vergleich: VergleichDict = {
       slug: "sureforms-alternative",
       title: "SureForms Alternative",
       badge: "Block vs. Block",
-      desc: "Both are block-native, making this the most even matchup in the series. Flinkform's edge: spam protection without reCAPTCHA, fonts and colors taken from your theme, and under 15 KB of frontend JS.",
+      desc: "Both are block-native, making this the most even matchup in the series. Flinkform's edge: spam protection without reCAPTCHA, fonts, colors and button style taken from your theme, and under 15 KB of frontend JS.",
     },
     {
       slug: "fluent-forms-alternative",

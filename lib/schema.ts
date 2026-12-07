@@ -121,7 +121,7 @@ const FEATURE_LIST = [
   "Submissions-Dashboard in WordPress mit Suche, Filter und Papierkorb",
   "Import aus Contact Form 7 inklusive Mails, Seiten werden automatisch umgestellt",
   "Fünf Startvorlagen: Kontakt, Rückruf, Projektanfrage, Termin, Newsletter",
-  "Übernimmt Schrift und Farben aus dem Theme",
+  "Übernimmt Schrift, Farben und Button-Stil aus dem Theme",
   "Frontend-JavaScript unter 15 KB gzipped, kein jQuery",
   "Formular-Markup besteht axe-core-Prüfungen gegen WCAG 2.1 A/AA (automatisiert, kein formales Audit)",
 ];

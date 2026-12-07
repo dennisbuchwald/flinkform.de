@@ -173,7 +173,7 @@ export const home = {
       },
       {
         title: "Kein Styling pro Kunde.",
-        desc: "Flinkform bringt kein eigenes Design mit: Schrift und Textfarbe kommen aus deinem Theme, Akzentfarbe und Rundung stellst du im Style-Panel ein. Das Formular sieht aus wie die Seite, auf der es steht.",
+        desc: "Formular rein, Felder rein, fertig: Schrift, Farben und der Button-Stil deines Themes kommen automatisch mit. Das Formular sieht aus wie aus einem Guss mit der Seite, auf der es steht.",
       },
       {
         title: "Kein Drittanbieter in der Datenschutzerklärung.",
@@ -277,7 +277,7 @@ export const home = {
       "Einfachauswahl wahlweise als klassische Liste oder als anklickbare Buttons in deiner Markenfarbe",
       "Spam-Schutz ohne externe Dienste: Honeypot, signierter Zeit-Check, Proof-of-Work mit Mathe-Fallback ohne JavaScript",
       "Admin- und Bestätigungs-Mails mit Merge-Tags",
-      "Schrift und Farben aus dem Theme, Style-Panel für Feldstil, Rundung und Akzent",
+      "Schrift, Farben und Button-Stil automatisch aus dem Theme, Style-Panel für alles Weitere",
       "Style-Panel: 4 Feld-Stile, 4 Label-Positionen (Floating Labels passen sich automatisch an den Hintergrund an), 3 Button-Stile, Farben für Beschriftungen, Hinweistexte und Überschriften direkt im Editor",
       "Weiterleitung auf Danke-Seite mit Conversion-Tracking-Parametern (GA4, Meta Pixel, Plausible)",
       "Popup-tauglich: In Modals und Popups senden Formulare ohne Neuladen ab, Erfolgsmeldung und Fehler erscheinen direkt im Popup",
@@ -351,7 +351,7 @@ export const home = {
       },
       {
         q: "Lohnt sich Flinkform für Agenturen?",
-        a: "Dafür ist die Agency-Lizenz gemacht: 149 € im Jahr für bis zu 25 Websites, unter 6 € pro Kundenseite. Das kostenlose Plugin bindet keinen externen Dienst ein, passt sich an Schrift und Farben des Themes an und hält die Seiten cachebar. Kein Styling und kein Drittanbieter-Absatz in der Datenschutzerklärung pro Kunde.",
+        a: "Dafür ist die Agency-Lizenz gemacht: 149 € im Jahr für bis zu 25 Websites, unter 6 € pro Kundenseite. Das kostenlose Plugin bindet keinen externen Dienst ein, übernimmt Schrift, Farben und Button-Stil des Themes und hält die Seiten cachebar. Kein Styling und kein Drittanbieter-Absatz in der Datenschutzerklärung pro Kunde.",
       },
       {
         q: "Brauche ich reCAPTCHA für den Spam-Schutz?",
@@ -371,7 +371,7 @@ export const home = {
       },
       {
         q: "Funktioniert Flinkform mit meinem Theme?",
-        a: "Ja, mit jedem Theme, das den Block-Editor unterstützt. Flinkform bringt bewusst kein eigenes Design mit: Schrift und Textfarbe kommen immer aus dem Theme. Hat das Theme in der theme.json eine Hauptfarbe namens „primary“, nutzt Flinkform sie für Buttons und Fokusrahmen. Viele Themes benennen ihre Farben anders, dann bleibt der Button neutral dunkel und du stellst die Farbe einmal im Style-Panel des Formulars ein. Dort legst du auch Feldstil, Rundung und die Farben für Beschriftungen und Hinweistexte fest, ganz ohne CSS. Wir selbst setzen Flinkform täglich mit GeneratePress ein.",
+        a: "Ja, mit jedem Theme, das den Block-Editor unterstützt. Flinkform bringt bewusst kein eigenes Design mit: Schrift und Textfarbe kommen immer aus dem Theme, und der Senden-Button übernimmt den Button-Stil deines Themes, also Farbe, Rundung, Abstände und Schrift. Bei Block-Themes wie Twenty Twenty-Five oder Ollie sieht er damit genauso aus wie die übrigen Buttons der Seite. Klassische Themes wie GeneratePress, Astra oder Kadence beschreiben ihre Buttons nicht in der theme.json, dort bekommt der Button die Akzentfarbe des Themes. Wer etwas anders will, stellt es im Style-Panel des Formulars ein: Feldstil, Rundung und Farben, ganz ohne CSS, und diese Einstellungen haben immer Vorrang. Wir selbst setzen Flinkform täglich mit GeneratePress ein.",
       },
       {
         q: "Funktioniert Flinkform mit Elementor oder Divi?",

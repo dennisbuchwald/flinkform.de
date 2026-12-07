@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: "Funktioniert Flinkform mit dem Kadence-Theme?",
-    a: "Ja. Flinkform läuft in jedem Theme, das den Block-Editor unterstützt, auch in Kadence. Schrift und Textfarbe kommen aus dem Theme, Akzentfarbe und Rundung stellst du im Style-Panel ein. Du kannst Kadence Blocks für Layouts behalten und nur die Formulare mit Flinkform bauen.",
+    a: "Ja. Flinkform läuft in jedem Theme, das den Block-Editor unterstützt, auch in Kadence. Der Senden-Button übernimmt die Akzentfarbe deines Kadence-Themes, Schrift und Textfarbe kommen ebenfalls aus dem Theme, Feinheiten stellst du im Style-Panel ein. Du kannst Kadence Blocks für Layouts behalten und nur die Formulare mit Flinkform bauen.",
   },
   {
     q: "Wann ist der Kadence-Formular-Block die bessere Wahl?",

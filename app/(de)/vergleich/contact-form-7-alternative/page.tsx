@@ -216,8 +216,8 @@ export default function Page() {
                 </li>
                 <li>
                   <strong>Sieht ab Werk gut aus.</strong> Flinkform übernimmt
-                  Schrift und Farben aus deinem Theme, den Rest stellst du im
-                  Style-Panel ein. CF7 überlässt das Styling dir.
+                  Schrift, Farben und Button-Stil aus deinem Theme.
+                  Feinheiten stellst du im Style-Panel ein. CF7 überlässt das Styling dir.
                 </li>
                 <li>
                   <strong>Schlank.</strong> Unter 15 KB Frontend-JS, ohne

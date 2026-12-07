@@ -110,6 +110,17 @@ export const roadmap = {
   changelog: [
     {
       area: "Free",
+      version: "1.15.3",
+      date: "07.12.2026",
+      items: [
+        "Der Senden-Button übernimmt den Button-Stil deines Themes: Farbe, Rundung, Abstände und Schrift aus theme.json und Site-Editor",
+        "Klassische Themes wie GeneratePress, Astra, Kadence und Blocksy geben dem Button ihre Akzentfarbe",
+        "Helle Theme-Buttons (z. B. Twenty Twenty-Three) bekommen lesbare Schrift statt Weiß auf Hellgrün",
+        "Getestet bis WordPress 7.2",
+      ],
+    },
+    {
+      area: "Free",
       version: "1.15.2",
       date: "19.11.2026",
       items: [

@@ -188,8 +188,8 @@ export default function Page() {
               <p>
                 Flinkform geht den nativen Weg: Jedes Feld ist ein
                 Gutenberg-Block, das Formular entsteht direkt in der Seite,
-                mit Live-Vorschau in deinem Theme-Design. Schrift und
-                Textfarbe kommen aus dem Theme, ergänzt um ein Style-Panel mit 4 Feld-Stilen, 4 Label-Positionen und
+                mit Live-Vorschau in deinem Theme-Design. Schrift, Farben
+                und Button-Stil kommen aus dem Theme, ergänzt um ein Style-Panel mit 4 Feld-Stilen, 4 Label-Positionen und
                 3 Button-Stilen. Kein Kontextwechsel, keine zweite UI. Was
                 das im Detail bedeutet, erklärt{" "}
                 <Link href="/wissen/was-ist-ein-block-natives-formular-plugin">

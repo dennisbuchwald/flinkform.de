@@ -164,7 +164,7 @@ export const home: HomeDict = {
       },
       {
         title: "No styling per client.",
-        desc: "Flinkform brings no design of its own: font and text color come from your theme, and you set accent color and corner radius in the Style panel. The form looks like the site it sits on.",
+        desc: "Add the form, add your fields, done: your theme's fonts, colors and button style come along automatically. The form looks like it was built with the site it sits on.",
       },
       {
         title: "No third party in the privacy policy.",
@@ -268,7 +268,7 @@ export const home: HomeDict = {
       "Single-choice fields as a classic list or as clickable buttons in your brand color",
       "Spam protection without third-party services: honeypot, signed time check, proof-of-work with a math fallback that works without JavaScript",
       "Admin and confirmation emails with merge tags",
-      "Font and colors from your theme, Style panel for field style, radius, and accent",
+      "Fonts, colors and button style taken from your theme automatically, Style panel for everything else",
       "Style panel: 4 field styles, 4 label positions (floating labels adapt automatically to the background), 3 button styles, colors for labels, help text, and headings right in the editor",
       "Redirect to a thank-you page with conversion tracking parameters (GA4, Meta Pixel, Plausible)",
       "Popup-ready: inside modals and popups, forms submit without a page reload, success and error messages appear right in the popup",
@@ -341,7 +341,7 @@ export const home: HomeDict = {
       },
       {
         q: "Is Flinkform a good fit for agencies?",
-        a: "That's what the Agency license is for: €149 a year for up to 25 sites, under €6 per client site. The free plugin loads no external service, adapts to the theme's fonts and colors, and keeps pages cacheable. No per-client styling and no third-party section in each privacy policy.",
+        a: "That's what the Agency license is for: €149 a year for up to 25 sites, under €6 per client site. The free plugin loads no external service, takes the theme's fonts, colors and button style, and keeps pages cacheable. No per-client styling and no third-party section in each privacy policy.",
       },
       {
         q: "Do I need reCAPTCHA for spam protection?",
@@ -361,7 +361,7 @@ export const home: HomeDict = {
       },
       {
         q: "Does Flinkform work with my theme?",
-        a: "Yes, with any theme that supports the block editor. Flinkform deliberately brings no design of its own: font and text color always come from your theme. If your theme's theme.json defines a main color named \"primary\", Flinkform uses it for buttons and focus rings. Many themes name their colors differently; then the button stays a neutral dark and you set the color once in the form's Style panel. That's also where you pick the field style, corner radius, and colors for labels and help text, no CSS required. We use Flinkform with GeneratePress every day.",
+        a: "Yes, with any theme that supports the block editor. Flinkform deliberately brings no design of its own: font and text color always come from your theme, and the submit button takes your theme's button style: color, corner radius, padding and font. In block themes like Twenty Twenty-Five or Ollie it looks exactly like the other buttons on the page. Classic themes like GeneratePress, Astra or Kadence don't describe their buttons in theme.json, so there the button gets the theme's accent color. If you want something different, set it in the form's Style panel: field style, corner radius and colors, no CSS required, and those settings always win. We use Flinkform with GeneratePress every day.",
       },
       {
         q: "Does Flinkform work with Elementor or Divi?",
