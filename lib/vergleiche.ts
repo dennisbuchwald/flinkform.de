@@ -170,6 +170,48 @@ export const vergleiche: Vergleich[] = [
       "/wissen/bewerbungsformular-wordpress",
     ],
   },
+  {
+    slug: "jetformbuilder-alternative",
+    competitor: "JetFormBuilder",
+    title: "JetFormBuilder Alternative",
+    badge: "Block gegen Block",
+    desc: "JetFormBuilder ist block-nativ und kostenlos sehr umfangreich. Flinkform ist schlanker, speichert keine IP-Adressen und löscht Einsendungen nach einer Frist automatisch.",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    related: [
+      "/wissen/was-ist-ein-block-natives-formular-plugin",
+      "/wissen/dsgvo-konformes-formular-plugin",
+      "/wissen/wordpress-formular-ohne-recaptcha",
+    ],
+  },
+  {
+    slug: "kadence-forms-alternative",
+    competitor: "Kadence Forms",
+    title: "Kadence Forms Alternative",
+    badge: "Formular-Check",
+    desc: "Der Formular-Block von Kadence Blocks speichert Einsendungen und bedingte Logik nur mit Pro, Multi-Step gibt es nicht. Flinkform hat beides kostenlos, in jedem Theme.",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    related: [
+      "/wissen/multi-step-formular-wordpress",
+      "/wissen/bedingte-logik-wordpress-formular",
+      "/wissen/gutenberg-formular-erstellen",
+    ],
+  },
+  {
+    slug: "jetpack-forms-alternative",
+    competitor: "Jetpack Forms",
+    title: "Jetpack Forms Alternative",
+    badge: "Datenschutz-Check",
+    desc: "Jetpack Forms ist kostenlos, braucht aber eine WordPress.com-Verbindung, speichert IP-Adressen und schickt Einsendungen zur Spam-Prüfung an Akismet. Flinkform bleibt komplett auf deinem Server.",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    related: [
+      "/blog/wordpress-formular-daten-usa",
+      "/wissen/formular-spam-stoppen-wordpress",
+      "/wissen/dsgvo-konformes-formular-plugin",
+    ],
+  },
 ];
 
 export function getVergleich(slug: string): Vergleich {

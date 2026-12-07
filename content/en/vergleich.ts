@@ -36,7 +36,7 @@ export const vergleich: VergleichDict = {
       slug: "sureforms-alternative",
       title: "SureForms Alternative",
       badge: "Block vs. Block",
-      desc: "Both are block-native, making this the most even matchup in the series. Flinkform's edge: spam protection without reCAPTCHA, theme.json inheritance, and under 15 KB of frontend JS.",
+      desc: "Both are block-native, making this the most even matchup in the series. Flinkform's edge: spam protection without reCAPTCHA, fonts and colors taken from your theme, and under 15 KB of frontend JS.",
     },
     {
       slug: "fluent-forms-alternative",
@@ -79,6 +79,24 @@ export const vergleich: VergleichDict = {
       title: "Jotform Alternative",
       badge: "Cloud Limits",
       desc: "Jotform caps its free plan at 100 submissions per month, with all data stored in the vendor's cloud. Flinkform stores unlimited submissions on your own server.",
+    },
+    {
+      slug: "jetformbuilder-alternative",
+      title: "JetFormBuilder Alternative",
+      badge: "Block vs. Block",
+      desc: "JetFormBuilder is block-native and very feature-rich for free. Flinkform is leaner, never stores IP addresses, and deletes submissions automatically after a retention period.",
+    },
+    {
+      slug: "kadence-forms-alternative",
+      title: "Kadence Forms Alternative",
+      badge: "Form Check",
+      desc: "The Kadence Blocks form block only saves submissions and conditional logic with Pro, and has no multi-step forms. Flinkform includes both for free, in any theme.",
+    },
+    {
+      slug: "jetpack-forms-alternative",
+      title: "Jetpack Forms Alternative",
+      badge: "Privacy Check",
+      desc: "Jetpack Forms is free, but needs a WordPress.com connection, stores IP addresses, and sends submissions to Akismet for spam checks. Flinkform stays entirely on your server.",
     },
   ],
   overview: {
