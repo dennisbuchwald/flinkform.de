@@ -173,8 +173,9 @@ export default function Page() {
                 Kein Kontextwechsel, keine zweite UI, die du lernen musst.
               </p>
               <p>
-                Dazu erbt Flinkform dein Theme-Design automatisch über
-                theme.json: Farben, Schrift, Abstände, Eckenradius. WPForms
+                Dazu bringt Flinkform bewusst kein eigenes Design mit:
+                Schrift und Textfarbe kommen aus deinem Theme, Akzentfarbe
+                und Rundung stellst du im Style-Panel ein. WPForms
                 bringt eigene Styles mit, die selten auf Anhieb zum Rest der
                 Seite passen.
               </p>

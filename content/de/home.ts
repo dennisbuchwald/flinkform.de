@@ -173,7 +173,7 @@ export const home = {
       },
       {
         title: "Kein Styling pro Kunde.",
-        desc: "Flinkform übernimmt Farben, Schriften und Abstände aus der theme.json. Das Formular sieht aus wie die Seite, auf der es steht.",
+        desc: "Flinkform bringt kein eigenes Design mit: Schrift und Textfarbe kommen aus deinem Theme, Akzentfarbe und Rundung stellst du im Style-Panel ein. Das Formular sieht aus wie die Seite, auf der es steht.",
       },
       {
         title: "Kein Drittanbieter in der Datenschutzerklärung.",
@@ -277,7 +277,7 @@ export const home = {
       "Einfachauswahl wahlweise als klassische Liste oder als anklickbare Buttons in deiner Markenfarbe",
       "Spam-Schutz ohne externe Dienste: Honeypot, signierter Zeit-Check, Proof-of-Work mit Mathe-Fallback ohne JavaScript",
       "Admin- und Bestätigungs-Mails mit Merge-Tags",
-      "Automatische theme.json-Übernahme: Farben, Typografie, Abstände, Radius",
+      "Schrift und Farben aus dem Theme, Style-Panel für Feldstil, Rundung und Akzent",
       "Style-Panel: 4 Feld-Stile, 4 Label-Positionen (Floating Labels passen sich automatisch an den Hintergrund an), 3 Button-Stile, Farben für Beschriftungen, Hinweistexte und Überschriften direkt im Editor",
       "Weiterleitung auf Danke-Seite mit Conversion-Tracking-Parametern (GA4, Meta Pixel, Plausible)",
       "Popup-tauglich: In Modals und Popups senden Formulare ohne Neuladen ab, Erfolgsmeldung und Fehler erscheinen direkt im Popup",

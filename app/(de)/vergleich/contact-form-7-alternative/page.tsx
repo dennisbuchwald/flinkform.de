@@ -34,7 +34,7 @@ const tldrRows = [
     feature: "Assets nur bei Bedarf",
     cells: [true, "lädt standardmäßig auf jeder Seite"],
   },
-  { feature: "Styling ab Werk", cells: ["erbt dein Theme", "ungestylt"] },
+  { feature: "Styling ab Werk", cells: ["passt sich dem Theme an", "ungestylt"] },
 ] as const;
 
 /** CF7-Form-Tags und ihr Gegenstück. Blocknamen wie im deutschen Inserter. */
@@ -215,9 +215,9 @@ export default function Page() {
                   Turnstile, kein AV-Vertrag mit einem Dritten.
                 </li>
                 <li>
-                  <strong>Sieht ab Werk gut aus.</strong> Flinkform erbt
-                  Farben, Typografie und Abstände aus deinem Theme
-                  (theme.json). CF7 überlässt das Styling dir.
+                  <strong>Sieht ab Werk gut aus.</strong> Flinkform übernimmt
+                  Schrift und Farben aus deinem Theme, den Rest stellst du im
+                  Style-Panel ein. CF7 überlässt das Styling dir.
                 </li>
                 <li>
                   <strong>Schlank.</strong> Unter 15 KB Frontend-JS, ohne

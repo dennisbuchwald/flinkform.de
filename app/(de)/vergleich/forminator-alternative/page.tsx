@@ -154,8 +154,9 @@ export default function Page() {
                 Theme-Design. Im Frontend nutzt es die WordPress
                 Interactivity API, kein jQuery, unter 15 KB JavaScript, und
                 Assets werden nur auf Seiten geladen, die tatsächlich ein
-                Formular enthalten. Farben, Schrift und Eckenradius übernimmt
-                es automatisch aus der theme.json deines Themes.
+                Formular enthalten. Schrift und Textfarbe übernimmt es aus
+                deinem Theme, Akzentfarbe und Rundung stellst du bei Bedarf
+                im Style-Panel ein.
               </p>
             </>
           ),

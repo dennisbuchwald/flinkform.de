@@ -29,7 +29,7 @@ const STRINGS = {
     footer: [
       "Spam-Schutz aktiv: ohne reCAPTCHA",
       "Frontend-JS unter 15 KB",
-      "Erbt dein Theme-Design",
+      "Passt sich deinem Theme an",
     ],
   },
   en: {
@@ -47,7 +47,7 @@ const STRINGS = {
     footer: [
       "Spam protection active: no reCAPTCHA",
       "Frontend JS under 15 KB",
-      "Inherits your theme design",
+      "Matches your theme",
     ],
   },
 } as const;

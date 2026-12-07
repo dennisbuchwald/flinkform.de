@@ -239,8 +239,7 @@ export default function Page() {
                 </Link>{" "}
                 gebaut: Jedes Feld ist ein Gutenberg-Block, das Formular
                 entsteht direkt in der Seite mit Live-Vorschau im
-                Theme-Design, das über theme.json automatisch übernommen
-                wird. Im Frontend läuft die Interactivity API ohne jQuery,
+                Theme-Design, Schrift und Farben kommen aus dem Theme. Im Frontend läuft die Interactivity API ohne jQuery,
                 unter 15 KB JavaScript, und Assets laden nur auf Seiten,
                 die tatsächlich ein Formular enthalten. Voraussetzung:
                 WordPress 6.5+ und PHP 8.1+.

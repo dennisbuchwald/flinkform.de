@@ -39,7 +39,7 @@ const tldrRows = [
   },
   { feature: "Approval-Workflows, PDF-Editor, E-Signatur", cells: [false, true] },
   {
-    feature: "Erbt Theme-Design (theme.json)",
+    feature: "Passt sich dem Theme an (Schrift, Farben)",
     cells: [true, "eigenes Formular-Design"],
   },
 ] as const;
@@ -220,8 +220,8 @@ export default function Page() {
               <p>
                 Ein iFrame kann das nicht: Er lädt ein fremdes Design in
                 deine Seite, braucht eigenes JavaScript vom Anbieter-Server
-                und passt sich deinem Theme nicht an. Flinkform erbt Farben,
-                Schrift und Eckenradius automatisch über theme.json, liefert
+                und passt sich deinem Theme nicht an. Flinkform übernimmt
+                Schrift und Textfarbe aus deinem Theme, liefert
                 unter 15 KB Frontend-JavaScript aus und lädt Assets nur auf
                 Seiten mit Formular. Wie Multi-Step-Formulare damit
                 aussehen:{" "}

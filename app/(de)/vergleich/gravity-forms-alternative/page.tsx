@@ -159,9 +159,9 @@ export default function Page() {
               Shortcode. Flinkform baut das Formular direkt in der Seite,
               Feld für Feld als Gutenberg-Block, mit Live-Vorschau in deinem
               Theme-Design. Änderungen macht der Redakteur dort, wo er
-              sowieso arbeitet. Und weil Flinkform die Design-Tokens aus
-              theme.json erbt, sieht das Formular ohne CSS-Nacharbeit aus wie
-              der Rest der Website.
+              sowieso arbeitet. Und weil Flinkform Schrift und Farben aus
+              dem Theme übernimmt und alles Weitere im Style-Panel regelt,
+              braucht das Formular keine CSS-Nacharbeit.
             </p>
           ),
         },

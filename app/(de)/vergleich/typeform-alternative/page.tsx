@@ -217,10 +217,10 @@ export default function Page() {
               <p>
                 Ehrlich gesagt: Das Vollbild-Erlebnis mit Animationen und
                 Tastatursteuerung, für das Typeform bekannt ist, bildet
-                Flinkform nicht nach. Dafür fügt sich das Formular über
-                theme.json automatisch in dein Website-Design ein: Farben,
-                Schrift, Eckenradius kommen aus deinem Theme statt aus einem
-                fremden Look. Das Frontend bleibt dabei unter 15 KB
+                Flinkform nicht nach. Dafür fügt sich das Formular in dein
+                Website-Design ein: Schrift und Textfarbe kommen aus deinem
+                Theme statt aus einem fremden Look, Akzentfarbe und Rundung
+                stellst du bei Bedarf im Style-Panel ein. Das Frontend bleibt dabei unter 15 KB
                 JavaScript, ohne jQuery, und lädt nur auf Seiten mit
                 Formular.
               </p>

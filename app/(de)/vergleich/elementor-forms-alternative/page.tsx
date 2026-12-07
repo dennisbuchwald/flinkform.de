@@ -162,8 +162,8 @@ export default function Page() {
                 normaler Seiteninhalt und funktioniert in jedem Theme, egal
                 ob Block-Theme, klassisches Theme oder eine Site, die
                 parallel Elementor nutzt. Wechselst du das Theme, bleibt das
-                Formular einfach stehen und übernimmt per theme.json
-                automatisch das neue Design. Wie das konkret aussieht, zeigt{" "}
+                Formular einfach stehen und übernimmt Schrift und Farben
+                des neuen Themes. Wie das konkret aussieht, zeigt{" "}
                 <Link href="/wissen/gutenberg-formular-erstellen">
                   unsere Anleitung zum Formular im Gutenberg-Editor
                 </Link>
@@ -241,8 +241,8 @@ export default function Page() {
               <li>
                 Du willst das Formular pixelgenau im visuellen Builder
                 stylen, im selben Workflow wie den Rest des Designs.
-                Flinkform setzt stattdessen auf theme.json-Vererbung plus
-                Style-Panel im Block-Editor.
+                Flinkform übernimmt stattdessen Schrift und Farben aus dem
+                Theme und bietet dazu ein Style-Panel im Block-Editor.
               </li>
             </ul>
           ),

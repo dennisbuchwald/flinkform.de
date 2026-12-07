@@ -71,7 +71,7 @@ export default function Page() {
       slug="sureforms-alternative"
       competitor="SureForms"
       h1="SureForms Alternative: Block-nativ gegen block-nativ"
-      answerFirst="Flinkform ist eine SureForms-Alternative aus Deutschland. Beide Plugins bauen Formulare direkt im WordPress-Block-Editor, doch Flinkform schützt ab Werk dreistufig vor Spam, ohne reCAPTCHA, hCaptcha oder Turnstile, übernimmt dein Theme-Design über theme.json und lädt unter 15 KB Frontend-JavaScript. Multi-Step-Formulare und bedingte Logik sind bei Flinkform kostenlos, bei SureForms Teil des Bezahlplans. SureForms punktet dafür mit AI-Formular-Generator und kostenlosen Stripe-Basiszahlungen."
+      answerFirst="Flinkform ist eine SureForms-Alternative aus Deutschland. Beide Plugins bauen Formulare direkt im WordPress-Block-Editor, doch Flinkform schützt ab Werk dreistufig vor Spam, ohne reCAPTCHA, hCaptcha oder Turnstile, übernimmt Schrift und Farben deines Themes und lädt unter 15 KB Frontend-JavaScript. Multi-Step-Formulare und bedingte Logik sind bei Flinkform kostenlos, bei SureForms Teil des Bezahlplans. SureForms punktet dafür mit AI-Formular-Generator und kostenlosen Stripe-Basiszahlungen."
       tldrColumns={["Flinkform", "SureForms"]}
       tldrRows={tldrRows}
       tldrNote="Stand September 2026. SureForms-Angaben laut wordpress.org/plugins/sureforms und sureforms.com/plans (Team: 149 $ regulär für 5 Websites, einen Einzel-Website-Plan gibt es nicht mehr)."
@@ -115,12 +115,12 @@ export default function Page() {
                   Was ist ein block-natives Formular-Plugin?
                 </Link>
                 . Der Unterschied liegt im Design-Ansatz: SureForms bringt
-                ein eigenes Styling-System mit. Flinkform erbt dein
-                Theme-Design automatisch über theme.json, also Farben,
-                Schrift, Abstände und Eckenradius, ergänzt um ein Style-Panel
+                ein eigenes Styling-System mit. Flinkform bringt kein eigenes
+                Design mit, Schrift und Textfarbe kommen aus deinem Theme,
+                ergänzt um ein Style-Panel
                 mit 4 Feld-Stilen, 4 Label-Positionen und 3 Button-Stilen.
-                Das Formular sieht ohne einen Handgriff so aus wie der Rest
-                deiner Website.
+                So fügt sich das Formular in deine Website ein, ohne
+                eigenes CSS.
               </p>
               <p>
                 Beim Frontend-Gewicht legt sich Flinkform fest: unter 15 KB
@@ -276,8 +276,8 @@ export default function Page() {
               große Sure-Ökosystem will, macht damit nichts falsch. Flinkform
               ist die bessere Wahl, wenn dir drei Dinge wichtiger sind:
               Spam-Schutz komplett ohne externe Dienste (kein reCAPTCHA, kein
-              Turnstile, kein Consent-Thema), automatische Theme-Integration
-              über theme.json und ein Frontend unter 15 KB. Dazu Multi-Step
+              Turnstile, kein Consent-Thema), Schrift und Farben aus dem
+              Theme und ein Frontend unter 15 KB. Dazu Multi-Step
               kostenlos, ein Hersteller in Deutschland und im{" "}
               <Link href="/pro">Pro-Add-on</Link> SEPA-Lastschrift für den
               DACH-Raum. Den Vergleich mit anderen Builder-Plugins findest du

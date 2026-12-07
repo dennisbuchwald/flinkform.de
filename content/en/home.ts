@@ -164,7 +164,7 @@ export const home: HomeDict = {
       },
       {
         title: "No styling per client.",
-        desc: "Flinkform picks up colors, fonts, and spacing from theme.json. The form looks like the site it sits on.",
+        desc: "Flinkform brings no design of its own: font and text color come from your theme, and you set accent color and corner radius in the Style panel. The form looks like the site it sits on.",
       },
       {
         title: "No third party in the privacy policy.",
@@ -268,7 +268,7 @@ export const home: HomeDict = {
       "Single-choice fields as a classic list or as clickable buttons in your brand color",
       "Spam protection without third-party services: honeypot, signed time check, proof-of-work with a math fallback that works without JavaScript",
       "Admin and confirmation emails with merge tags",
-      "Automatic theme.json integration: colors, typography, spacing, corner radius",
+      "Font and colors from your theme, Style panel for field style, radius, and accent",
       "Style panel: 4 field styles, 4 label positions (floating labels adapt automatically to the background), 3 button styles, colors for labels, help text, and headings right in the editor",
       "Redirect to a thank-you page with conversion tracking parameters (GA4, Meta Pixel, Plausible)",
       "Popup-ready: inside modals and popups, forms submit without a page reload, success and error messages appear right in the popup",
