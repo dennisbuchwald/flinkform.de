@@ -110,6 +110,17 @@ export const roadmap: RoadmapDict = {
   changelog: [
     {
       area: "Free",
+      version: "1.16.0",
+      date: "Dec 11, 2026",
+      items: [
+        "Input fields and labels take your theme's style: background, border, corner radius, padding, font and focus color from theme.json and the Site Editor (WordPress 7.2)",
+        "Fields now match the height of your theme's other fields; Style panel settings still take priority",
+        "Floating labels no longer sit on top of the placeholder text",
+        "Consent text and choice options no longer pick up uppercase from your theme's label style",
+      ],
+    },
+    {
+      area: "Free",
       version: "1.15.3",
       date: "Dec 7, 2026",
       items: [

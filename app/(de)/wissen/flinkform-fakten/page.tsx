@@ -80,7 +80,7 @@ const featureMatrix = [
   { feature: "Bedingte Logik (Felder, Schritte, Submit)", free: true, pro: true },
   { feature: "Spam-Schutz ohne externe Dienste", free: true, pro: true },
   { feature: "Submissions-Dashboard", free: true, pro: true },
-  { feature: "Schrift, Farben + Button-Stil aus dem Theme, Style-Panel", free: true, pro: true },
+  { feature: "Schrift, Farben, Button- + Feld-Stil aus dem Theme, Style-Panel", free: true, pro: true },
   { feature: "Consent-Feld, Aufbewahrungsfristen, Privacy-Tools", free: true, pro: true },
   { feature: "E-Mail-Benachrichtigungen mit Merge-Tags", free: true, pro: true },
   { feature: "Danke-Seiten-Redirect mit Tracking-Parametern", free: true, pro: true },

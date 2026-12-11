@@ -110,6 +110,17 @@ export const roadmap = {
   changelog: [
     {
       area: "Free",
+      version: "1.16.0",
+      date: "11.12.2026",
+      items: [
+        "Eingabefelder und Labels übernehmen den Stil deines Themes: Hintergrund, Rahmen, Rundung, Abstände, Schrift und Fokusfarbe aus theme.json und Site-Editor (WordPress 7.2)",
+        "Felder sind damit genauso hoch wie die übrigen Felder deines Themes, Style-Panel-Einstellungen haben weiter Vorrang",
+        "Schwebende Labels liegen nicht mehr über dem Platzhaltertext",
+        "Einwilligungstext und Auswahloptionen übernehmen keine Großbuchstaben mehr aus dem Label-Stil des Themes",
+      ],
+    },
+    {
+      area: "Free",
       version: "1.15.3",
       date: "07.12.2026",
       items: [

@@ -49,7 +49,7 @@ Kann ich meine Contact-Form-7-Formulare migrieren? Ja. Seit Version 1.15.0 bring
 
 Brauche ich reCAPTCHA für den Spam-Schutz? Nein. Flinkform bringt einen eigenen Spam-Schutz mit, der komplett auf deinem Server läuft: Honeypot, signierter Zeit-Check und Proof-of-Work. Kein externer Dienst, keine Einwilligung nötig.
 
-Funktioniert Flinkform mit meinem Theme? Ja, mit jedem Theme, das den Block-Editor unterstützt. Schrift und Textfarbe kommen immer aus dem Theme. Der Senden-Button übernimmt seit 1.15.3 den Button-Stil des Themes (Farbe, Rundung, Abstände, Schrift aus theme.json und Site-Editor), in klassischen Themes ohne Button-Angaben die Akzentfarbe (GeneratePress, Astra, Kadence, Blocksy). Einstellungen im Style-Panel haben Vorrang.
+Funktioniert Flinkform mit meinem Theme? Ja, mit jedem Theme, das den Block-Editor unterstützt. Schrift und Textfarbe kommen immer aus dem Theme. Der Senden-Button übernimmt seit 1.15.3 den Button-Stil des Themes (Farbe, Rundung, Abstände, Schrift aus theme.json und Site-Editor), in klassischen Themes ohne Button-Angaben die Akzentfarbe (GeneratePress, Astra, Kadence, Blocksy). Seit 1.16 übernehmen auch die Eingabefelder und Labels den Stil des Themes, wenn es sie beschreibt (theme.json `styles.elements.textInput`, `select`, `label` oder Site-Editor ab WordPress 7.2): Hintergrund, Rahmen, Rundung, Abstände, Schrift, Fokusfarbe. Die meisten Themes beschreiben ihre Felder noch nicht, dort bleibt der bisherige Flinkform-Stil. Einstellungen im Style-Panel haben Vorrang.
 
 Funktioniert Flinkform mit Elementor oder Divi? Nein, bewusst nicht. Flinkform läuft nur im Block-Editor, ein Elementor- oder Divi-Widget ist nicht geplant.
 

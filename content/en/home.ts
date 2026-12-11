@@ -164,7 +164,7 @@ export const home: HomeDict = {
       },
       {
         title: "No styling per client.",
-        desc: "Add the form, add your fields, done: your theme's fonts, colors and button style come along automatically. The form looks like it was built with the site it sits on.",
+        desc: "Add the form, add your fields, done: your theme's fonts, colors, button style and, where the theme describes them, its input field style come along automatically. The form looks like it was built with the site it sits on.",
       },
       {
         title: "No third party in the privacy policy.",
@@ -361,7 +361,7 @@ export const home: HomeDict = {
       },
       {
         q: "Does Flinkform work with my theme?",
-        a: "Yes, with any theme that supports the block editor. Flinkform deliberately brings no design of its own: font and text color always come from your theme, and the submit button takes your theme's button style: color, corner radius, padding and font. In block themes like Twenty Twenty-Five or Ollie it looks exactly like the other buttons on the page. Classic themes like GeneratePress, Astra or Kadence don't describe their buttons in theme.json, so there the button gets the theme's accent color. If you want something different, set it in the form's Style panel: field style, corner radius and colors, no CSS required, and those settings always win. We use Flinkform with GeneratePress every day.",
+        a: "Yes, with any theme that supports the block editor. Flinkform deliberately brings no design of its own: font and text color always come from your theme, and the submit button takes your theme's button style: color, corner radius, padding and font. In block themes like Twenty Twenty-Five or Ollie it looks exactly like the other buttons on the page. If your theme also describes its input fields and labels (theme.json or the Site Editor from WordPress 7.2), the fields take their background, border, corner radius, padding, font and focus color since version 1.16. Classic themes like GeneratePress, Astra or Kadence don't describe their buttons in theme.json, so there the button gets the theme's accent color. If you want something different, set it in the form's Style panel: field style, corner radius and colors, no CSS required, and those settings always win. We use Flinkform with GeneratePress every day.",
       },
       {
         q: "Does Flinkform work with Elementor or Divi?",

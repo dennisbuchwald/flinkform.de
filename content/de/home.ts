@@ -173,7 +173,7 @@ export const home = {
       },
       {
         title: "Kein Styling pro Kunde.",
-        desc: "Formular rein, Felder rein, fertig: Schrift, Farben und der Button-Stil deines Themes kommen automatisch mit. Das Formular sieht aus wie aus einem Guss mit der Seite, auf der es steht.",
+        desc: "Formular rein, Felder rein, fertig: Schrift, Farben, Button-Stil und, wo das Theme sie beschreibt, auch der Stil der Eingabefelder kommen automatisch mit. Das Formular sieht aus wie aus einem Guss mit der Seite, auf der es steht.",
       },
       {
         title: "Kein Drittanbieter in der Datenschutzerklärung.",
@@ -371,7 +371,7 @@ export const home = {
       },
       {
         q: "Funktioniert Flinkform mit meinem Theme?",
-        a: "Ja, mit jedem Theme, das den Block-Editor unterstützt. Flinkform bringt bewusst kein eigenes Design mit: Schrift und Textfarbe kommen immer aus dem Theme, und der Senden-Button übernimmt den Button-Stil deines Themes, also Farbe, Rundung, Abstände und Schrift. Bei Block-Themes wie Twenty Twenty-Five oder Ollie sieht er damit genauso aus wie die übrigen Buttons der Seite. Klassische Themes wie GeneratePress, Astra oder Kadence beschreiben ihre Buttons nicht in der theme.json, dort bekommt der Button die Akzentfarbe des Themes. Wer etwas anders will, stellt es im Style-Panel des Formulars ein: Feldstil, Rundung und Farben, ganz ohne CSS, und diese Einstellungen haben immer Vorrang. Wir selbst setzen Flinkform täglich mit GeneratePress ein.",
+        a: "Ja, mit jedem Theme, das den Block-Editor unterstützt. Flinkform bringt bewusst kein eigenes Design mit: Schrift und Textfarbe kommen immer aus dem Theme, und der Senden-Button übernimmt den Button-Stil deines Themes, also Farbe, Rundung, Abstände und Schrift. Bei Block-Themes wie Twenty Twenty-Five oder Ollie sieht er damit genauso aus wie die übrigen Buttons der Seite. Beschreibt dein Theme auch seine Eingabefelder und Labels (theme.json oder Site-Editor ab WordPress 7.2), übernehmen die Felder seit Version 1.16 Hintergrund, Rahmen, Rundung, Abstände, Schrift und Fokusfarbe. Klassische Themes wie GeneratePress, Astra oder Kadence beschreiben ihre Buttons nicht in der theme.json, dort bekommt der Button die Akzentfarbe des Themes. Wer etwas anders will, stellt es im Style-Panel des Formulars ein: Feldstil, Rundung und Farben, ganz ohne CSS, und diese Einstellungen haben immer Vorrang. Wir selbst setzen Flinkform täglich mit GeneratePress ein.",
       },
       {
         q: "Funktioniert Flinkform mit Elementor oder Divi?",
