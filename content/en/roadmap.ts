@@ -110,6 +110,17 @@ export const roadmap: RoadmapDict = {
   changelog: [
     {
       area: "Free",
+      version: "1.16.1",
+      date: "Dec 14, 2026",
+      items: [
+        "Fields no longer stack on top of each other in the block editor: the editor now spaces them like the page, in every label position",
+        "With labels as placeholders, the editor shows the label inside each field instead of empty fields",
+        "Labels beside fields: a field with help text no longer shrinks, the help text sits on its own line underneath",
+        "Floating labels on select fields are no longer struck through by the border in the editor",
+      ],
+    },
+    {
+      area: "Free",
       version: "1.16.0",
       date: "Dec 11, 2026",
       items: [

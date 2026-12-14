@@ -110,6 +110,17 @@ export const roadmap = {
   changelog: [
     {
       area: "Free",
+      version: "1.16.1",
+      date: "14.12.2026",
+      items: [
+        "Im Block-Editor kleben die Felder nicht mehr aneinander: Der Editor hält jetzt dieselben Abstände wie die Seite, in jeder Label-Position",
+        "Mit Labels als Platzhalter zeigt auch der Editor den Label-Text im Feld statt leerer Felder",
+        "Labels neben dem Feld: Felder mit Hilfetext schrumpfen nicht mehr, der Hilfetext steht in einer eigenen Zeile darunter",
+        "Schwebende Labels an Auswahlfeldern werden im Editor nicht mehr vom Rahmen durchgestrichen",
+      ],
+    },
+    {
+      area: "Free",
       version: "1.16.0",
       date: "11.12.2026",
       items: [
